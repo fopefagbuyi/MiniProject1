@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <div class="header-text">
+        <h1>Course Explorer</h1>
+        <p>Browse and explore university courses</p>
+    </div>
+
+    <button id="darkModeBtn">☾ Dark Mode</button>
+</header>
+
+<main>
+    <section class="upload-section">
+        <h2>Upload Course Data</h2>
+        <input type="file" id="fileInput" accept=".json">
+        <p id="errorMessage"></p>
+    </section>
+
+    <div class="search-container">
+        <input type="search"
+               id="courseSearch"
+               placeholder="Search by course name or ID...">
+    </div>
+
+    <section class="filters">
+        <div>
+            <label for="departmentFilter">Department</label>
+            <select id="departmentFilter">
+                <option value="">All</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="yearFilter">Year</label>
+            <select id="yearFilter">
+                <option value="">All</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="creditsFilter">Credits</label>
+            <select id="creditsFilter">
+                <option value="">All</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="semesterFilter">Semester</label>
+            <select id="semesterFilter">
+                <option value="">All</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="sortBy">Sort By</label>
+            <select id="sortBy">
+                <option value="title">Title</option>
+                <option value="id">ID</option>
+                <option value="semester">Semester</option>
+            </select>
+        </div>
+    </section>
+
+    <div class="course-container">
+        <section class="course-list">
+            <h2>Courses</h2>
+            <p id="courseCount">0 courses</p>
+            <div id="courseList"></div>
+        </section>
+
+        <section class="course-details">
+            <h2>Course Details</h2>
+            <div id="courseDetails">
+                Select a course to view its details.
+            </div>
+        </section>
+    </div>
+</main>
+
+</body>
+</html>
